@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:28:44+08:00",
+ "generated_at": "2026-12-05T17:59:06+08:00",
  "rules": {
   "version": "v3",
   "effective": null,
@@ -15,12 +15,12 @@
   "deadline": "end of 2026"
  },
  "equity": {
-  "ts": "2026-12-05T17:28+08:00",
-  "drawdownPct": 13.7,
-  "dayPnlPct": -2.42,
+  "ts": "2026-12-05T17:59+08:00",
+  "drawdownPct": 13.71,
+  "dayPnlPct": -2.43,
   "file": "site-equity.json (computed for the site; not the team ledger)",
-  "goalProgressPct": -8.05,
-  "returnPct": -8.05,
+  "goalProgressPct": -8.06,
+  "returnPct": -8.06,
   "hwmReturnPct": 6.55,
   "basis": "total equity (main + sub-account) vs the 2026-09-30 baseline"
  },
@@ -200,7 +200,7 @@
    "wallet": "Spot"
   }
  ],
- "holdingsAt": "2026-12-05T17:28:28.878896+08:00",
+ "holdingsAt": "2026-12-05T17:58:51.311650+08:00",
  "schedule": {
   "strategist": {
    "time": "20:17",
@@ -283,9 +283,9 @@
   "tradeLog": "2026-10-08T20:50+08:00",
   "decisionLog": "2026-10-12T08:42+08:00",
   "signal": "2026-10-11 14:55",
-  "snapshot": "2026-12-05T17:28:28.878896+08:00",
-  "heartbeat": "2026-12-05T17:26:44+08:00",
-  "panel": "2026-12-05T17:28:43+08:00",
+  "snapshot": "2026-12-05T17:58:51.311650+08:00",
+  "heartbeat": "2026-12-05T17:58:02+08:00",
+  "panel": "2026-12-05T17:59:05+08:00",
   "rants": "2026-10-13 09:41 北京",
   "report": "2026-10-13 09:33",
   "rumor": null,
